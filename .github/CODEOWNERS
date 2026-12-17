@@ -268,6 +268,10 @@
 /modules/lightmapper_rd/                      @godotengine/rendering
 /modules/lightmapper_rd/**/*.py               @godotengine/rendering @godotengine/buildsystem
 /modules/lightmapper_rd/**/SCsub              @godotengine/rendering @godotengine/buildsystem
+/modules/mac_ray/                             @godotengine/rendering
+/modules/mac_ray/**/*.py                      @godotengine/rendering @godotengine/buildsystem
+/modules/mac_ray/**/*.sh                      @godotengine/rendering @godotengine/buildsystem
+/modules/mac_ray/**/SCsub                     @godotengine/rendering @godotengine/buildsystem
 /modules/meshoptimizer/                       @godotengine/rendering
 /modules/meshoptimizer/**/*.py                @godotengine/rendering @godotengine/buildsystem
 /modules/meshoptimizer/**/SCsub               @godotengine/rendering @godotengine/buildsystem
