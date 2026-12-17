@@ -1,0 +1,7 @@
+[configuration]
+entry_symbol = "mac_ray_init"
+compatibility_minimum = "4.8"
+reloadable = false
+
+[libraries]
+macos.arm64 = "res://addons/mac_ray/libmacray.dylib"

@@ -1,0 +1,15 @@
+config_version=5
+
+[application]
+config/name="MacRay"
+run/main_scene="res://gallery.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+rendering_device/driver.macos="metal"
+renderer/rendering_method="forward_plus"

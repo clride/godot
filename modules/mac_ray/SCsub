@@ -1,0 +1,19 @@
+#!/usr/bin/env python
+from pathlib import Path
+
+Import("env")
+Import("env_modules")
+
+env_mac_ray = env_modules.Clone()
+
+
+def embed_metal(target, source, env):
+    code = Path(str(source[0])).read_text(encoding="utf-8")
+    Path(str(target[0])).write_text('R"METAL(\n' + code + '\n)METAL"\n', encoding="utf-8")
+
+
+shader = env_mac_ray.Command("native/shader.gen.h", "native/trace.metal", embed_metal)
+objects = []
+env_mac_ray.add_source_files(objects, "register_types.mm")
+env_mac_ray.Depends(objects, shader)
+env.modules_sources += objects

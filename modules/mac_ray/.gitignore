@@ -1,0 +1,6 @@
+.godot/
+native/gdextension_interface.h
+native/shader.gen.h
+*.dylib
+.DS_Store
+addons/mac_ray/mac_ray.gdextension*
